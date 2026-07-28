@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+
+  --color-navy-950: #061018;
+  --color-navy-900: #0a1a2e;
+  --color-navy-800: #0f2744;
+  --color-navy-700: #16365c;
+  --color-navy-600: #1e4a7a;
+  --color-navy-500: #2a5f96;
+  --color-navy-100: #d6e4f5;
+  --color-navy-50: #eef4fb;
+
+  --color-accent-600: #0f766e;
+  --color-accent-500: #14b8a6;
+  --color-accent-400: #2dd4bf;
+  --color-accent-50: #f0fdfa;
+
+  --color-surface: #f5f8fc;
+  --color-ink: #0a1a2e;
+  --color-muted: #5a6b7d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background-color: var(--color-surface);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background-color: color-mix(in oklab, var(--color-accent-500) 35%, white);
+  color: var(--color-navy-900);
+}
